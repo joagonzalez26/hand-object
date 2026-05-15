@@ -1,4 +1,12 @@
-# AR Hand Object v2
+# AR Hand Object
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/d96f8523-fe9f-40b9-a8b7-06778b5e9202" />
+
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/30008810-de1b-4a31-b553-716168261b0e" />
+
+
+
+
 
 Proyecto interactivo desarrollado en Python que utiliza visión por computadora para controlar objetos visuales en tiempo real mediante gestos de la mano.
 
